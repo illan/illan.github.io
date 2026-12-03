@@ -81,7 +81,7 @@ async function fetchAllRepos() {
 
   // La API solo devuelve repositorios públicos. Se excluyen los archivados.
   return allRepos
-    .filter(repo => !repo.archived)
+    .filter(repo => !repo.archived&&!repo.fork)
     .sort((a, b) => new Date(b.pushed_at || b.updated_at) - new Date(a.pushed_at || a.updated_at));
 }
 
