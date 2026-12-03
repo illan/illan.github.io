@@ -1,4 +1,4 @@
-const GITHUB_USER = "illanpalao";
+const GITHUB_USER = "illan";
 const API_BASE = `https://api.github.com/users/${GITHUB_USER}/repos`;
 
 const repoList = document.querySelector("#repo-list");
