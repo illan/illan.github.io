@@ -26,7 +26,7 @@ nav { display: flex; gap: 24px; align-items: center; }
 nav a, .text-link { font-size: .92rem; font-weight: 600; text-decoration: none; }
 nav a:hover, .text-link:hover { color: var(--accent); }
 
-.hero { padding: clamp(58px, 10vw, 112px) 0 90px; max-width: 800px; }
+.hero { max-width: 800px; }
 .eyebrow { margin: 0 0 14px; color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: .13em; }
 .status-dot { display: inline-block; width: 8px; height: 8px; margin-right: 7px; border-radius: 50%; background: #29a879; vertical-align: 1px; }
 h1, h2 { font-family: "Space Grotesk", system-ui, sans-serif; letter-spacing: -.055em; line-height: 1.1; }
